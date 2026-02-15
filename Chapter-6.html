@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 6 - Bootstrap Tables</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <div
+      class="container my-4 d-flex align-items-center justify-content-between"
+    >
+      <a href="chapter-5.html" class="btn btn-outline-primary">⬅ Previous</a>
+
+      <h1 class="m-0 text-center flex-grow-1">Chapter 6: Bootstrap Tables</h1>
+
+      <a href="chapter-7.html" class="btn btn-primary">Next ➡</a>
+    </div>
+    <hr />
+
+    <div class="container">
+      <!-- 1 -->
+      <h2>1. Basic Table (<code>.table</code>)</h2>
+      <p>The <code>.table</code> class adds basic styling to an HTML table.</p>
+
+      <table class="table">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Role</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Amit</td>
+          <td>Developer</td>
+        </tr>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;table class="table"&gt;...&lt;/table&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 2 -->
+      <h2>2. Striped Rows (<code>.table-striped</code>)</h2>
+      <p>Adds zebra-striping to table rows.</p>
+
+      <table class="table table-striped">
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Laptop</td>
+          <td>₹50,000</td>
+        </tr>
+        <tr>
+          <td>Mobile</td>
+          <td>₹20,000</td>
+        </tr>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;table class="table table-striped"&gt;...&lt;/table&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 3 -->
+      <h2>3. Bordered Table (<code>.table-bordered</code>)</h2>
+      <p>Adds borders to all table cells.</p>
+
+      <table class="table table-bordered">
+        <tr>
+          <th>City</th>
+          <th>Country</th>
+        </tr>
+        <tr>
+          <td>Delhi</td>
+          <td>India</td>
+        </tr>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;table class="table table-bordered"&gt;...&lt;/table&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 4 -->
+      <h2>4. Hover Rows (<code>.table-hover</code>)</h2>
+      <p>Highlights rows when hovered.</p>
+
+      <table class="table table-hover">
+        <tr>
+          <th>User</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>Ravi</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>Neha</td>
+          <td>Inactive</td>
+        </tr>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;table class="table table-hover"&gt;...&lt;/table&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 5 -->
+      <h2>5. Small Table (<code>.table-sm</code>)</h2>
+      <p>Reduces padding for compact tables.</p>
+
+      <table class="table table-sm table-bordered">
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+        </tr>
+        <tr>
+          <td>Pen</td>
+          <td>10</td>
+        </tr>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;table class="table table-sm"&gt;...&lt;/table&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 6 -->
+      <h2>6. Contextual Rows (<code>.table-success</code>, etc.)</h2>
+      <p>Used to represent meaning like success, warning, or danger.</p>
+
+      <table class="table">
+        <tr class="table-success">
+          <td>Order Completed</td>
+        </tr>
+        <tr class="table-warning">
+          <td>Order Pending</td>
+        </tr>
+        <tr class="table-danger">
+          <td>Order Failed</td>
+        </tr>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;tr class="table-success"&gt;...&lt;/tr&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 7 -->
+      <h2>7. Table Head Styling (<code>.table-dark</code>)</h2>
+      <p>Styles the table header separately.</p>
+
+      <table class="table">
+        <thead class="table-dark">
+          <tr>
+            <th>Name</th>
+            <th>Marks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Rohit</td>
+            <td>85</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;thead class="table-dark"&gt;...&lt;/thead&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 8 -->
+      <h2>8. Borderless Table (<code>.table-borderless</code>)</h2>
+      <p>Removes all borders.</p>
+
+      <table class="table table-borderless">
+        <tr>
+          <td>No</td>
+          <td>Borders</td>
+        </tr>
+      </table>
+
+      <pre class="bg-light p-3">
+&lt;table class="table table-borderless"&gt;...&lt;/table&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- 9 -->
+      <h2>9. Responsive Table (<code>.table-responsive</code>)</h2>
+      <p>Makes tables scrollable on small screens.</p>
+
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>City</th>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>Aman</td>
+            <td>a@gmail.com</td>
+            <td>9999999999</td>
+            <td>Delhi</td>
+          </tr>
+        </table>
+      </div>
+
+      <pre class="bg-light p-3">
+&lt;div class="table-responsive"&gt;
+    &lt;table class="table"&gt;...&lt;/table&gt;
+&lt;/div&gt;
+</pre
+      >
+
+      <hr />
+
+      <!-- Summary -->
+      <h2>10. Summary</h2>
+      <ul>
+        <li><code>.table</code> → base table</li>
+        <li><code>.table-striped</code> → zebra rows</li>
+        <li><code>.table-bordered</code> → borders</li>
+        <li><code>.table-hover</code> → hover effect</li>
+        <li><code>.table-sm</code> → compact</li>
+        <li><code>.table-success</code> → contextual meaning</li>
+        <li><code>.table-responsive</code> → mobile support</li>
+      </ul>
+    </div>
+
+    <!-- Footer -->
+    <div class="container text-center my-4">
+      <hr />
+      <p>📘 Bootstrap Learning Repository | Chapter 6</p>
+    </div>
+  </body>
+</html>

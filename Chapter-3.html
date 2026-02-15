@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 3 - Typography</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <div
+      class="container my-4 d-flex align-items-center justify-content-between"
+    >
+      <a href="index.html" class="btn btn-outline-secondary">🏠</a>
+
+      <a href="Chapter-2.html" class="btn btn-outline-primary m-2">⬅</a>
+
+      <h1 class="m-0 text-center flex-grow-1">Chapter 3: Typography</h1>
+
+      <a href="Chapter-4.html" class="btn btn-primary">➡</a>
+    </div>
+    <hr />
+
+    <div class="container">
+      <!-- Default Typography -->
+      <h2>Default Font Size & Line Height</h2>
+
+      <p>Bootstrap’s default typography depends on the version being used.</p>
+
+      <ul>
+        <li>
+          <strong>Bootstrap 3:</strong>
+          Font size <code>14px</code>, line height <code>1.428</code>
+        </li>
+        <li>
+          <strong>Bootstrap 4 & 5:</strong>
+          Font size <code>16px</code>, line height <code>1.5</code>
+        </li>
+      </ul>
+
+      <p>
+        In this course, we are using <strong>Bootstrap 5</strong>, so the
+        default font size is <code>16px</code>.
+      </p>
+      <p>
+        Bootstrap applies a default font size of <code>16px</code> and a line
+        height of <code>1.5</code>. These styles are applied to the
+        <code>&lt;body&gt;</code> tag.
+      </p>
+
+      <p><strong>Example Output:</strong></p>
+      <p>This is normal paragraph text using Bootstrap defaults.</p>
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;p&gt;This is normal paragraph text using Bootstrap defaults.&lt;/p&gt;
+    </pre
+      >
+
+      <hr />
+
+      <!-- Headings -->
+      <h2>2. Headings</h2>
+      <p>Bootstrap styles all HTML heading tags automatically.</p>
+
+      <p><strong>Output:</strong></p>
+      <h1>Heading 1 (h1)</h1>
+      <h2>Heading 2 (h2)</h2>
+      <h3>Heading 3 (h3)</h3>
+      <h4>Heading 4 (h4)</h4>
+      <h5>Heading 5 (h5)</h5>
+      <h6>Heading 6 (h6)</h6>
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;
+    </pre
+      >
+
+      <hr />
+
+      <!-- small & mark -->
+      <h2>3. Small & Mark Tags</h2>
+
+      <p><strong>Output:</strong></p>
+      <p>This is a <small>small text</small> example.</p>
+      <p>This is a <mark>highlighted text</mark> example.</p>
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;p&gt;This is a &lt;small&gt;small text&lt;/small&gt; example.&lt;/p&gt;
+
+&lt;p&gt;This is a &lt;mark&gt;highlighted text&lt;/mark&gt; example.&lt;/p&gt;
+    </pre
+      >
+
+      <hr />
+
+      <!-- Abbr -->
+      <h2>4. Abbreviation (abbr)</h2>
+
+      <p><strong>Output:</strong></p>
+      <p>
+        <abbr title="Hyper Text Markup Language">HTML</abbr> and
+        <abbr title="Cascading Style Sheets">CSS</abbr>
+      </p>
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;abbr title="Hyper Text Markup Language"&gt;HTML&lt;/abbr&gt;
+&lt;abbr title="Cascading Style Sheets"&gt;CSS&lt;/abbr&gt;
+    </pre
+      >
+
+      <hr />
+
+      <!-- Blockquote -->
+      <h2>5. Blockquote</h2>
+
+      <p><strong>Normal Blockquote:</strong></p>
+      <blockquote class="blockquote">
+        <p>Learning never exhausts the mind.</p>
+        <footer class="blockquote-footer">Leonardo da Vinci</footer>
+      </blockquote>
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;blockquote class="blockquote"&gt;
+    &lt;p&gt;Learning never exhausts the mind.&lt;/p&gt;
+    &lt;footer class="blockquote-footer"&gt;Leonardo da Vinci&lt;/footer&gt;
+&lt;/blockquote&gt;
+    </pre
+      >
+
+      <p><strong>Blockquote Reverse (Right Aligned):</strong></p>
+      <blockquote class="blockquote text-end">
+        <p>Code is like humor. When you have to explain it, it’s bad.</p>
+        <footer class="blockquote-footer">Cory House</footer>
+      </blockquote>
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;blockquote class="blockquote text-end"&gt;
+    &lt;p&gt;Code is like humor...&lt;/p&gt;
+&lt;/blockquote&gt;
+    </pre
+      >
+
+      <hr />
+
+      <!-- DL DT -->
+      <h2>6. Description List (dl, dt, dd)</h2>
+
+      <p><strong>Output:</strong></p>
+      <dl>
+        <dt>HTML</dt>
+        <dd>Markup language used to structure web pages.</dd>
+
+        <dt>CSS</dt>
+        <dd>Used to style web pages.</dd>
+
+        <dt>Bootstrap</dt>
+        <dd>Front-end framework for responsive design.</dd>
+      </dl>
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;Markup language used to structure web pages.&lt;/dd&gt;
+&lt;/dl&gt;
+    </pre
+      >
+
+      <hr />
+
+      <!-- Code Kbd Pre -->
+      <h2>7. Code, Kbd & Pre Tags</h2>
+
+      <p><strong>Inline Code:</strong></p>
+      <p>Use <code>console.log("Hello")</code> to print output.</p>
+
+      <p><strong>Keyboard Input:</strong> kbd is the short form of keyboard</p>
+      <p>Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.</p>
+
+      <p><strong>Preformatted Code Block:</strong></p>
+      <pre class="bg-light p-3">
+&lt;div class="container"&gt;
+    &lt;h1&gt;Hello Bootstrap&lt;/h1&gt;
+&lt;/div&gt;
+    </pre
+      >
+
+      <p><strong>Code:</strong></p>
+      <pre class="bg-light p-3">
+&lt;code&gt;console.log("Hello")&lt;/code&gt;
+&lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;S&lt;/kbd&gt;
+&lt;pre&gt;...&lt;/pre&gt;
+    </pre
+      >
+      <p>
+        The <code>&lt;code&gt;</code> tag is used to display
+        <strong>inline code snippets</strong>. It uses a
+        <strong>monospace font</strong> so the code is easy to read and visually
+        different from normal text.
+      </p>
+
+      <p>
+        The <code>&lt;kbd&gt;</code> tag represents
+        <strong>keyboard input</strong>. Bootstrap styles it with a
+        <strong>monospace font</strong>, a <strong>background color</strong>,
+        and a <strong>border</strong> to make it look like a keyboard key.
+      </p>
+
+      <p>
+        The <code>&lt;pre&gt;</code> tag is used for
+        <strong>preformatted text</strong>. It preserves:
+      </p>
+
+      <ul>
+        <li>Spaces</li>
+        <li>Line breaks</li>
+        <li>Indentation</li>
+      </ul>
+
+      <p>
+        This makes <code>&lt;pre&gt;</code> perfect for displaying
+        <strong>code blocks</strong>, because the formatting stays exactly as
+        written in the HTML file.
+      </p>
+    </div>
+
+    <!-- Footer -->
+    <div class="container text-center my-4">
+      <hr />
+      <p>📘 Bootstrap Learning Repository | Chapter 3</p>
+    </div>
+  </body>
+</html>
